@@ -1,0 +1,10 @@
+[submodule "st_ws/src/third_party/unitree_ros2"]
+	path = st_ws/src/third_party/unitree_ros2
+	url = https://github.com/danielpmorton/unitree_ros2
+[submodule "st_ws/src/third_party/vrpn_mocap"]
+	path = st_ws/src/third_party/vrpn_mocap
+	url = https://github.com/alvinsunyixiao/vrpn_mocap
+[submodule "st_ws/src/rosidl_dds"]
+	path = st_ws/src/rosidl_dds
+	url = https://github.com/ros2/rosidl_dds
+	branch = jazzy
