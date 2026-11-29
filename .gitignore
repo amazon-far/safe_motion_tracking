@@ -1,0 +1,20 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Outputs
+logs/
+motions/
+reports/
+deploy/
+wandb/
+
+# ROS 2 build output
+st_ws/build/
+st_ws/install/
+st_ws/log/
+
+# Assorted
+untracked/

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safe_tracking"
+version = "0.1.0"
+description = "Safety-conditioned motion tracking for humanoid robots"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "asl_rl[onnx,wandb] @ git+https://github.com/StanfordASL/asl_rl",
+    "frax==0.1.0",
+    "jax[cuda13]>=0.12.1",
+    "mujoco<4.0",
+    "mujoco-mjx[warp]<4.0",
+    "numpy",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["st_rl*"]
+exclude = ["st_rl.tests*"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["st_rl"]

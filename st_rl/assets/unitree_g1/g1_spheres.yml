@@ -1,0 +1,13 @@
+# Reduced-order sphere model of the G1, used for the safety observation and the
+# safety penalty / termination. Centers are in each link's local frame (m).
+collision_spheres:
+  pelvis: [{center: [0.0, 0.0, 0.0], radius: 0.175}]
+  torso_link: [{center: [0.0, 0.0, 0.35], radius: 0.175}]
+  right_ankle_roll_link: [{center: [0.035, 0.0, 0.0], radius: 0.15}]
+  left_ankle_roll_link: [{center: [0.035, 0.0, 0.0], radius: 0.15}]
+  right_wrist_yaw_link: [{center: [0.1, 0.0, 0.0], radius: 0.1}]
+  left_wrist_yaw_link: [{center: [0.1, 0.0, 0.0], radius: 0.1}]
+  left_elbow_link: [{center: [0.0, 0.0, 0.0], radius: 0.075}]
+  right_elbow_link: [{center: [0.0, 0.0, 0.0], radius: 0.075}]
+  right_knee_link: [{center: [0.0, 0.0, 0.0], radius: 0.1}]
+  left_knee_link: [{center: [0.0, 0.0, 0.0], radius: 0.1}]
