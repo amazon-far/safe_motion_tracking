@@ -10,7 +10,7 @@ readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.12"
 dependencies = [
-    "asl_rl[onnx,wandb] @ git+https://github.com/StanfordASL/asl_rl",
+    "asl_rl[onnx,wandb]",
     "frax==0.1.0",
     "jax[cuda13]>=0.12.1",
     "mujoco<4.0",
@@ -18,6 +18,9 @@ dependencies = [
     "numpy",
     "pyyaml",
 ]
+
+[tool.uv.sources]
+asl_rl = { path = "third_party/asl_rl", editable = true }
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]

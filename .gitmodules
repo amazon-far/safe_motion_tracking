@@ -9,3 +9,6 @@
 	path = st_ws/src/rosidl_dds
 	url = https://github.com/ros2/rosidl_dds
 	branch = jazzy
+[submodule "third_party/asl_rl"]
+	path = third_party/asl_rl
+	url = https://github.com/stanfordasl/asl_rl
