@@ -130,5 +130,4 @@ See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more inform
 
 ## License
 
-This project is licensed under the Apache-2.0 License.
-
+This project is licensed under the Apache-2.0 License. See [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES) for any third-party assets (meshes, xmls).
