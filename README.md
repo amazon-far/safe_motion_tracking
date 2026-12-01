@@ -92,6 +92,8 @@ Other scenes, in adddition to `box`, include `none`, `spheres`, and `cylinders`,
 
 ### ROS2 (Sim/Hardware)
 
+To set up your ROS2 environment and dependencies, see the README in the ROS2 workspace: [st_ws/README.md](st_ws/README.md)
+
 To test the ROS2 deployment stack in sim, 
 
 ```
@@ -102,7 +104,7 @@ ros2 launch g1_control deploy.launch.py \
   motion_path:=deploy/motion.bin
 ```
 
-This will bring up a state machine and a MuJoCo scene to replicate the communication that would be seen on the hardware. You'll neded to run the `export.py` script in `safe_tracking` first to generate the ONNX files and motion binary. 
+This will bring up a state machine and a MuJoCo scene to replicate the communication that would be seen on the hardware. You'll need to run the `export.py` script in `safe_tracking` first to generate the ONNX files and motion binary. 
 
 To step through the state machine in a terminal (without a connection to the Unitree controller), you can run any of the following (after running `source st_ws/scripts/setup_sim.sh`):
 
