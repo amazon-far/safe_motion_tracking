@@ -1,6 +1,7 @@
 [submodule "st_ws/src/third_party/unitree_ros2"]
 	path = st_ws/src/third_party/unitree_ros2
-	url = https://github.com/danielpmorton/unitree_ros2
+	url = https://github.com/unitreerobotics/unitree_ros2
+	ignore = untracked
 [submodule "st_ws/src/third_party/vrpn_mocap"]
 	path = st_ws/src/third_party/vrpn_mocap
 	url = https://github.com/alvinsunyixiao/vrpn_mocap
