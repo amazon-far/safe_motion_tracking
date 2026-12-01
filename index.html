@@ -52,11 +52,50 @@
       </div>
 
       <nav class="links">
+        <!-- <a href="https://arxiv.org/pdf/TODO">Paper</a> -->
+        <!-- <a href="https://arxiv.org/abs/TODO">arXiv</a> -->
         <a href="https://youtu.be/6aESRIJ5p0M">Video</a>
+        <a href="https://github.com/amazon-far/safe_motion_tracking">Code</a>
       </nav>
     </header>
 
+    <section id="hero" style="margin-top: 48px;">
+      <figure class="figure-card">
+        <img src="./static/images/hero_4000px.jpg">
+      </figure>
+      <p class="caption hero-caption">
+        <strong><em>How can we constrain highly-dynamic, hard-to-model motion tracking for humanoids?</em></strong>
+        We study the inherent conflicts between agile motion tracking and safety, and propose an observation structure
+        and training curriculum to enable expert policies to maintain <em>both</em> tracking performance and safety.
+        Shown above: hardware experiments on the Unitree G1, tracking an unmodified reference motion from the LAFAN1 set
+        which, when tracked blindly, would result in collisions with obstacles and departure from a predefined workspace.
+        With our <em>safety-conditioned</em> policy, the robot remains collision-free while maintaining high-quality
+        tracking performance when unconstrained.
+      </p>
+    </section>
+    
+    <section id="abstract" style="margin-top: 64px;">
+      <h2 class="eyebrow">Abstract</h2>
+      <div class="narrow">
+        <p class="lede">
+          Reinforcement learning has recently enabled humanoid robots to track agile reference motions, but blindly
+          tracking these motions (with no knowledge of the external environment) can quickly lead to damage or injury
+          to the robot, its surroundings, and any people in close proximity. Purely model-based safety layers provide
+          an initial approach to addressing these problems, but these typically require strong assumptions about the
+          dynamics model and contacts to work reliably. To reduce assumptions and address this gap in humanoid safety,
+          we present a procedure for training whole-body tracking policies in a <em>safety-conditioned</em> manner,
+          allowing the robot to capably track a reference motion when far from obstacles, and minimally adjust its
+          behavior to remain safe when obstacles are near. In experiments on highly-constrained scenes, we demonstrate
+          a reduction in expected constraint violation magnitude of 97% across a suite of reference motions, and show
+          successful transfer to collision-free motion tracking on hardware. Our findings extend to cases where we
+          evaluate on collision geometry <em>unseen in training</em>, and with <em>runtime-adjusted</em> conservatism
+          parameters. Broadly, results suggest that safety can be learned as a natural extension of motion tracking.
+        </p>
+      </div>
+    </section>
+
     <section id="video" style="margin-top: 48px;">
+      <h2 class="eyebrow">Video</h2>
       <figure class="figure-card">
         <iframe style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0;"
           src="https://www.youtube-nocookie.com/embed/6aESRIJ5p0M"
@@ -66,32 +105,15 @@
       </figure>
     </section>
 
-    <section id="abstract" style="margin-top: 64px;">
-      <h2 class="eyebrow">Abstract</h2>
-      <div class="narrow">
-        <p class="lede">
-          Reinforcement learning has recently enabled humanoid robots to track agile reference motions, but blindly
-          tracking these motions (with no knowledge of the external environment) can quickly lead to damage or injury
-          to the robot, its surroundings, and any people in close proximity. Purely model-based safety layers provide an
-          initial approach to addressing these problems, but these typically require strong assumptions about the
-          dynamics model, contacts, and the geometry of the environment to work reliably. To reduce assumptions and
-          address this gap in humanoid safety, we present a procedure for training whole-body tracking policies in a
-          <em>safety-conditioned</em> manner, allowing the robot to capably track a reference motion while safely far
-          from obstacles, and minimally adjust its behavior to remain safe when obstacles are near. In experiments on
-          highly-constrained scenes, we demonstrate a reduction in expected constraint violation magnitude of 97% across
-          a suite of reference motions, with up to 100% violation reduction on certain tasks. These findings extend to
-          cases where we evaluate on collision geometry <em>unseen in training</em>, and with <em>runtime-adjusted</em>
-          conservatism parameters. Broadly, results suggest that safety can be learned as a natural extension of motion
-          tracking.
-        </p>
-      </div>
-    </section>
-
-    <section id="more" style="margin-top: 64px;">
-      <div class="narrow">
-        <h3 class="statement">More information coming soon</h3>
-      </div>
-    </section>
+    <section id="bibtex">
+      <h2 class="eyebrow">BibTeX</h2>
+      <pre><button class="copy" type="button">Copy</button><code>@article{morton2026safetracking,
+  author={Morton, Daniel and Pavone, Marco and Sferrazza, Carlo and Sreenath, Koushil},
+  title={Safety-Conditioned Motion Tracking for Humanoid Robots},
+  year={2026},
+}</code></pre>
+</section>
+<!-- url={https://arxiv.org/abs/TODO}, -->
 
     <footer class="footer">
       <span>dmorton [at] stanford [dot] edu</span>
