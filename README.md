@@ -1,5 +1,7 @@
 # Safety-Conditioned Motion Tracking for Humanoid Robots
 
+[![Paper](http://img.shields.io/badge/arXiv-2612.03087-B31B1B.svg)](https://arxiv.org/abs/2612.03087)
+
 
 Whole-body tracking with collision avoidance
 
@@ -131,3 +133,15 @@ See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more inform
 ## License
 
 This project is licensed under the Apache-2.0 License. See [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES) for any third-party assets (meshes, xmls).
+
+
+## Citation
+
+```
+@article{morton2026safetracking,
+  author={Morton, Daniel and Pavone, Marco and Sferrazza, Carlo and Sreenath, Koushil},
+  title={Safety-Conditioned Motion Tracking for Humanoid Robots},
+  journal={arXiv preprint arXiv:2612.03087},
+  year={2026},
+}
+```
